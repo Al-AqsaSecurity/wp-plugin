@@ -1,0 +1,40 @@
+# Hybrid News Live - Translation Template
+# Copyright (C) 2025
+msgid ""
+msgstr ""
+"Project-Id-Version: Hybrid News Live 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-admin.php:24
+msgid "Hybrid News Manager"
+msgstr ""
+
+#: includes/class-admin.php:25
+msgid "Hybrid News"
+msgstr ""
+
+#: includes/class-admin.php:34
+msgid "Add/Manage News"
+msgstr ""
+
+#: includes/class-admin.php:35
+msgid "Manage News"
+msgstr ""
+
+#: includes/class-admin.php:44
+msgid "Add New News"
+msgstr ""
+
+#: includes/class-admin.php:45
+msgid "Add News"
+msgstr ""
+
+# Add more translation strings as needed

@@ -1,0 +1,115 @@
+/**
+ * Admin Dashboard CSS for Hybrid News Live
+ *
+ * @package    Hybrid_News_Live
+ * @subpackage Hybrid_News_Live/admin/css
+ * @since      1.0.0
+ */
+
+/* Dashboard Layout */
+.hybrid-dashboard {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0;
+}
+
+.hybrid-dashboard-header {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.hybrid-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.hybrid-dashboard-card {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.hybrid-dashboard-card h3 {
+    margin-top: 0;
+    color: #23282d;
+    font-size: 16px;
+}
+
+/* Statistics Cards */
+.hybrid-stats-card {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.hybrid-stats-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0073aa;
+    margin-bottom: 5px;
+}
+
+.hybrid-stats-label {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Quick Actions */
+.hybrid-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.hybrid-quick-action {
+    background: #0073aa;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.hybrid-quick-action:hover {
+    background: #005a87;
+    color: #fff;
+}
+
+/* Recent Activity */
+.hybrid-recent-activity {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.hybrid-activity-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.hybrid-activity-item:last-child {
+    border-bottom: none;
+}
+
+.hybrid-activity-time {
+    color: #666;
+    font-size: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hybrid-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hybrid-quick-actions {
+        grid-template-columns: 1fr;
+    }
+}
